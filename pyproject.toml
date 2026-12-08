@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-cli-tools"
+version = "0.1.0"
+dependencies = [
+    "Pillow",
+    # Nanti kalau proyek baru butuh library lain (misal pypdf), tinggal tambahkan di sini
+]
+
+[tool.setuptools]
+packages = ["tools"]
+
+[project.scripts]
+resizeimg = "tools.img_tool:main"
+# Contoh penambahan proyek berikutnya:
+# mergepdf = "tools.pdf_tool:main"
