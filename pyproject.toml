@@ -15,5 +15,6 @@ packages = ["tools"]
 
 [project.scripts]
 resizeimg = "tools.img_tool:main"
-# Contoh penambahan proyek berikutnya:
-# mergepdf = "tools.pdf_tool:main"
+resizeimg-gui = "tools.img_tool_gui:main"
+rmbg = "tools.rmbg_tool:main"
+
